@@ -1,4 +1,4 @@
-\# 🏥 Medi — Agentic Medical Research Assistant
+\# 🏥 Dorimedi — Agentic Medical Research Assistant
 
 
 
